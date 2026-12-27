@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_corr_promos",
+  "source_file": "ClothingSalesDataAnalysis.sas",
+  "source_blob_sha": "c7cc7d1886d362072e93208a96483cf15affda7d",
+  "source_commit": "ab9037aab267f7a897355b6425d679479cd66e67",
+  "notes": "Same DATA step on the 30-row inline sample, then PROC CORR SPEARMAN of PROMOS with AVRG FRE MON DAYS GMP."
+}

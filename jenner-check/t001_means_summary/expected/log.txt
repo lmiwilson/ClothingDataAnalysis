@@ -1,0 +1,30 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data ClothingSales;
+5          	infile datalines dlm=',';
+6          	input CID Zip FRE MON CC AVRG PSWEAT PKNITop PKNITDress PBBLouse PBJ PCAR PCAS PShirt Pdress PSuit POW PJ PF PL PC GMP PROMOS DAYS MDown CLUST Percent IDays Ilife;
+7          datalines;
+38         ;
+39         run;
+
+NOTE: The data set WORK.CLOTHINGSALES has 30 observations and 29 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+40
+41         PROC MEANS DATA=ClothingSales;
+42         	VAR CID Zip FRE MON CC AVRG PSWEAT PKNITop PKNITDress PBBLouse PBJ PCAR PCAS PShirt Pdress PSuit POW PJ PF PL PC GMP PROMOS DAYS MDown CLUST Percent IDays Ilife;
+43         	Title 'Summary of Clothing Sales Data';
+44         RUN;
+NOTE: There were 30 observations read from the data set WORK.CLOTHINGSALES.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45
+46
