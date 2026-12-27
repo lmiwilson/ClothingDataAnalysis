@@ -1,0 +1,40 @@
+                                 Correlation of Number of Marketing Promotions on File                                 1
+                                                                                   05:25 Sunday, December 27, 2026
+
+                                                   The CORR Procedure
+
+                              5  With Variables:  AVRG     FRE      MON      DAYS     GMP
+                              1       Variables:  PROMOS
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev      Median     Minimum     Maximum
+
+                     AVRG            30   146.03867   151.08764   104.99500    21.27000   782.08000
+                     FRE             30     3.50000     2.94490     2.00000     1.00000    12.00000
+                     MON             30   413.49767   393.84997   288.25000    77.00000  1663.46000
+                     DAYS            30   404.16667   218.32720   354.50000    49.00000   702.00000
+                     GMP             30     0.49767     0.18669     0.53500    -0.25000     0.68000
+                     PROMOS          30    13.16667     7.57529    15.00000     0.00000    27.00000
+
+
+                                       Spearman Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                                              PROMOS
+
+                                                  AVRG       0.36323
+                                                              0.0485
+
+                                                  FRE        0.65562
+                                                              <.0001
+
+                                                  MON        0.78522
+                                                              <.0001
+
+                                                  DAYS       0.75671
+                                                              <.0001
+
+                                                  GMP        0.19877
+                                                              0.2923

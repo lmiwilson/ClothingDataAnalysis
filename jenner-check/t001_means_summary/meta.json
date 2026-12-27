@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_means_summary",
+  "source_file": "ClothingSalesDataAnalysis.sas",
+  "source_blob_sha": "c7cc7d1886d362072e93208a96483cf15affda7d",
+  "source_commit": "ab9037aab267f7a897355b6425d679479cd66e67",
+  "notes": "Reads the customer CSV via a DATA step and runs PROC MEANS over all 29 variables; sample of the first 30 CSV rows inlined as datalines, infile redirected to datalines."
+}

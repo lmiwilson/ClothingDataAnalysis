@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-27T05:25:04.536328Z",
+  "_captured_run_id": "r_cf711e32c24247e2a4b06c538180aeee",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CLOTHINGSALES has 30 observations and 29 variables.",
+    "NOTE: PROCEDURE CORR used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
